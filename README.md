@@ -2,6 +2,10 @@
 
 An end-to-end data analytics project analyzing the **Sample Superstore** dataset. Demonstrates the full analytics pipeline: data cleaning, feature engineering, exploratory data analysis, SQL queries, and dashboarding (Power BI).
 
+![Total profit by category: Technology $145.5K, Office Supplies $122.4K, Furniture $18.4K](reports/profit_by_category.png)
+
+![Profit as a share of sales at each discount level: positive up to 20%, negative above it](reports/discount_vs_profit.png)
+
 ## Dataset
 
 - **Source**: Sample Superstore (9,994 rows, 13 columns)

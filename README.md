@@ -43,9 +43,9 @@ Retail-Sales-Analytics/
 
 ## Key Insights
 
-- **80.6%** of orders are profitable; **19.4%** are loss-making
-- **Technology** has the highest profit margin (15.6%); **Furniture** the lowest (3.9%)
-- **West region** leads in sales; **Central region** has the highest loss rate (32.4%)
+- **80.6%** of order lines make a profit; **18.7%** lose money
+- **Technology** has the highest profit margin (17.4%); **Furniture** the lowest (2.5%), as total profit ÷ total sales
+- **West region** leads in sales; **Central region** has the highest loss rate (31.9% of order lines)
 - Discounts >20% almost always result in losses
 - 10 states are net loss-making
 
